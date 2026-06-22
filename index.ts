@@ -1,0 +1,11 @@
+import {Accion} from "./Accion";
+import {EmisorAlerta} from "./IEmisorAlerta";
+import {ReceptorAlerta} from "./IReceptorAlerta";
+import {Inversionista} from "./Inversionista";
+const inversionista1=new Inversionista();
+const inversionista2=new Inversionista();
+const Google=new Accion("Google",150);
+Google.registrar(inversionista1);
+Google.registrar(inversionista2);
+Google.precio;
+//Google.cambiarPrecio();
